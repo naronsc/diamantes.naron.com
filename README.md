@@ -1,2 +1,2 @@
-# diamantes.naron.com
+# freefire-store
 Diamantes FF
